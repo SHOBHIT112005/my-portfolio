@@ -7,7 +7,7 @@ export const siteConfig = {
   // Basic info
   name: "Shobhit Gupta",
   role: "Full Stack Developer",
-  location: "Varanasi, India",
+  location: "India",
   timezone: "IST",
   email: "shobhitgupta200511@gmail.com",
   phone: "+91 80772 26327",

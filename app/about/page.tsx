@@ -102,14 +102,14 @@ const timeline = [
   {
     year: "2026",
     role: "Building full stack, end to end",
-    company: "TechNest · Cognito · Asset Management",
-    desc: "Three production-shaped builds in one year: a Go and Next.js storefront with Stripe and Redis, an AI learning platform on MERN, and an enterprise Blazor app with a Gemini admin agent.",
+    company: "TechNest (shipped) · Asset Management · Gambare Companion · Productivity Guardian",
+    desc: "Shipped TechNest in early 2026 — Stripe checkout and the Redis cart were the last pieces. Then an enterprise Blazor app with a Gemini admin agent, a Live2D VS Code companion with Voicevox audio, and an offline-first Windows productivity app in C#.",
   },
   {
     year: "2025",
-    role: "Shipping tools I actually use",
-    company: "Gambare Companion · Productivity Guardian",
-    desc: "A Live2D VS Code companion with Voicevox audio, and an offline-first Windows productivity app in C#. Side projects are where I try the ideas that don't fit a coursework brief.",
+    role: "Wiring AI into a real product",
+    company: "Cognito · TechNest (started)",
+    desc: "An AI learning platform on the MERN stack — the build where an LLM stopped being a side experiment and became a feature users depended on. TechNest started here too, in pieces: the Go API and catalog first, payments and caching later.",
   },
   {
     year: "2024",
@@ -125,9 +125,9 @@ const timeline = [
   },
   {
     year: "2022",
-    role: "B.Tech, Computer Science",
+    role: "B.Tech, Chemical Engineering",
     company: "IIT (BHU) Varanasi",
-    desc: "Started the degree that gave me the fundamentals — operating systems, DBMS, OOP, and a habit of reading the spec before the tutorial. Finished with a CGPA of 8.61.",
+    desc: "Chemical engineering by degree, software by choice. The coursework taught me to model systems and check assumptions before trusting a result; the rest — C++, OOP, DBMS, operating systems — I picked up outside the syllabus and kept going. Finished with a CGPA of 8.61.",
   },
 ];
 
@@ -135,7 +135,7 @@ const facts = [
   { symbol: "⌘", label: "Go-to language", detail: "C++ for contests, Go for services" },
   { symbol: "◷", label: "Contest ritual", detail: "LeetCode weeklies, most Sundays" },
   { symbol: "⚙", label: "Current obsession", detail: "Agent evals & Clean Architecture" },
-  { symbol: "⌂", label: "Based in", detail: "Varanasi, India — IST" },
+  { symbol: "⌂", label: "Based in", detail: "India — IST" },
 ];
 
 export default function AboutPage() {
@@ -274,7 +274,7 @@ export default function AboutPage() {
           <div className="lg:col-span-5 about-photo opacity-0">
             <div className="relative aspect-[3/4] rounded-2xl overflow-hidden ring-2 ring-accent/20">
               <Image
-                src="/images/portrait.webp"
+                src="/images/portrait.jpg"
                 alt={siteConfig.name}
                 fill
                 className="object-cover"

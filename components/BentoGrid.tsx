@@ -335,7 +335,7 @@ export default function BentoGrid() {
             <div>
               <div className="relative w-14 h-14 rounded-2xl overflow-hidden mb-5 ring-2 ring-accent/20">
                 <Image
-                  src="/images/portrait.webp"
+                  src="/images/portrait.jpg"
                   alt={siteConfig.name}
                   fill
                   className="object-cover"
