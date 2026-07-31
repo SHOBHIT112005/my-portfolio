@@ -19,26 +19,6 @@
   --purple: #b15fff;
 }
 
-[data-theme="light"] {
-  --bg: #ebe8e1;
-  --bg-elevated: #e2ded5;
-  --bg-card: #f7f6f2;
-  --bg-card-hover: #ffffff;
-  --border: #d2cec4;
-  --border-hover: #b4afa3;
-  --text: #1c1917;
-  --text-secondary: #514e47;
-  --text-tertiary: #7a766e;
-  --accent: #5f8016;
-  --accent-dim: #4d6a11;
-  --accent-glow: rgba(95, 128, 22, 0.15);
-}
-
-/* The default gradient's pale mid-stop disappears on a light background */
-[data-theme="light"] .gradient-text {
-  background: linear-gradient(135deg, var(--accent) 0%, #86ad24 50%, var(--accent) 100%);
-}
-
 @theme inline {
   --color-bg: var(--bg);
   --color-bg-elevated: var(--bg-elevated);
