@@ -25,8 +25,8 @@ export const siteConfig = {
   socials: {
     github: "https://github.com/SHOBHIT112005",
     linkedin: "https://www.linkedin.com/in/shobhit-gupta-4a0b9b258/",
-    leetcode: "https://leetcode.com/u/SHOBHIT112005/",
-    codeforces: "https://codeforces.com/profile/SHOBHIT112005",
+    leetcode: "https://leetcode.com/u/Shin-Tensa-Zangetsu/",
+    codeforces: "https://codeforces.com/profile/Jainatic",
   },
 
   // Headline numbers used across the site

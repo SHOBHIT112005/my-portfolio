@@ -55,6 +55,7 @@ Every animation from the original design is intact:
 - Ping dots on "Open to work", shimmer on the competitive-programming card, rotating hero rings
 
 ## Recent Changes
+- Jul 31, 2026: Corrected the LeetCode and Codeforces profile links to the real accounts (`Shin-Tensa-Zangetsu` and `Jainatic`) — updates everywhere they appear: footer, contact page, and the coding-practice card on the homepage
 - Jul 31, 2026: Moved each project's category label from the image corner to beside the project title, and added tech-stack tags to the end of every project description (all 7 cards, not just the two featured ones)
 - Jul 31, 2026: Swapped in real artwork — `technest.png` on the big TechNest card, `apple-iphone.png` on the Apple iPhone card, `gambare.png` on Gambare Companion, `sorting-visualizer.png` on Sorting Visualizer. Smaller project cards now show an image when one is set and fall back to the tinted block when it isn't
 - Jul 31, 2026: Softened the light theme (warm off-white `#ebe8e1` instead of near-white, darker green accent so small text is readable), widened the navbar info strip so it fills the space between the logo and the links, added a "Live" link on the TechNest title pointing at the deployed site, and corrected all wording from "final-year student" to "B.Tech from IIT (BHU)" — FAQ questions are now phrased in the first person
