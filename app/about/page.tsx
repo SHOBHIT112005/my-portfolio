@@ -483,7 +483,11 @@ export default function AboutPage() {
                       {item.role}
                     </h3>
                     <span className="text-sm text-accent font-medium">{item.company}</span>
-                    <p className="text-text-secondary text-base mt-3 leading-relaxed max-w-md">
+                    <p
+                      className={`text-text-secondary text-base mt-3 leading-relaxed max-w-md ${
+                        isEven ? "md:ml-auto" : ""
+                      }`}
+                    >
                       {item.desc}
                     </p>
                   </div>
