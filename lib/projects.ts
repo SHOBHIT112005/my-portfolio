@@ -78,7 +78,7 @@ export const projects: Project[] = [
   },
   {
     title: "Gambare Companion",
-    subtitle: "Live2D AI Coding Partner for VS Code",
+    subtitle: "Live2D Coding Partner for VS Code",
     excerpt:
       "A VS Code extension that puts an animated Live2D character in your editor. She reacts to syntax errors, fixed builds, and idle time with Voicevox-synthesised, lip-synced Japanese voice lines and bilingual subtitles.",
     stack: ["TypeScript", "WebGL", "Live2D", "Voicevox", "VS Code API"],
