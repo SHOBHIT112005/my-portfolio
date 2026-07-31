@@ -42,3 +42,7 @@ next-env.d.ts
 
 # ShipStudio metadata
 .shipstudio/
+
+# docs
+CLAUDE.md
+SITE.md
