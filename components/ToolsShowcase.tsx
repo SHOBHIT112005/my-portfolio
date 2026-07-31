@@ -40,13 +40,6 @@ const milestones = [
     meta: "Top 3%",
     color: "var(--hot)",
   },
-  {
-    title: "Testing & quality",
-    detail:
-      "50+ unit tests at 75% coverage on production UI; 60+ integration cases at 85% coverage across 15+ endpoints.",
-    meta: "85%",
-    color: "var(--accent)",
-  },
 ];
 
 export default function ToolsShowcase() {
