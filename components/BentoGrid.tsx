@@ -430,7 +430,9 @@ export default function BentoGrid() {
                   fill
                   sizes="(max-width: 768px) 100vw, 42vw"
                   loading="lazy"
-                  className="object-cover transition-transform duration-700 group-hover:scale-105"
+                  className={`${
+                    featured[1].imageFit === "contain" ? "object-contain" : "object-cover"
+                  } transition-transform duration-700 group-hover:scale-105`}
                 />
                 <div className="absolute inset-0 bg-gradient-to-t from-bg-card to-transparent" />
                 <span className="absolute top-5 right-5 font-[family-name:var(--font-display)] text-7xl font-black text-white/[0.06]">
