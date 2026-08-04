@@ -16,7 +16,7 @@ const faqs = [
   },
   {
     q: "Which part of the stack do I actually enjoy most?",
-    a: "The backend. Designing the data model, keeping response times honest, and deciding what to cache. On TechNest, moving the cart into Redis cut database reads by about 60% — that kind of measurable change is the fun part.",
+    a: "The backend. Designing the data model, keeping response times honest, and deciding what to cache. On TechNest, moving the cart into Redis cut database reads by about 60% - that kind of measurable change is the fun part.",
     tag: "Stack",
     tagColor: "var(--cool)",
   },
@@ -28,7 +28,7 @@ const faqs = [
   },
   {
     q: "Do I write tests?",
-    a: "Yes. 50+ React Testing Library unit tests at 75% coverage on the OnePV site, and 60+ integration cases across 15+ REST endpoints at 85% coverage on Cognito — covering auth, course CRUD, and payment flows.",
+    a: "Yes. 50+ React Testing Library unit tests at 75% coverage on the OnePV site, and 60+ integration cases across 15+ REST endpoints at 85% coverage on Cognito - covering auth, course CRUD, and payment flows.",
     tag: "Quality",
     tagColor: "var(--warm)",
   },
@@ -40,7 +40,7 @@ const faqs = [
   },
   {
     q: "Am I open to freelance or contract work?",
-    a: "Yes, alongside a full-time role. Email is the fastest way to reach me — I reply within a day, and I'm happy to walk through the architecture of anything on this site.",
+    a: "Yes, alongside a full-time role. Email is the fastest way to reach me - I reply within a day, and I'm happy to walk through the architecture of anything on this site.",
     tag: "Contact",
     tagColor: "var(--accent)",
   },
@@ -139,7 +139,7 @@ function FAQItem({
         </div>
       </button>
 
-      {/* Answer — animated height */}
+      {/* Answer - animated height */}
       <div ref={answerRef} className="overflow-hidden" style={{ height: 0 }}>
         <div ref={contentRef} className="pl-16 sm:pl-[4.5rem] pb-8 pr-14 opacity-0 -translate-y-2">
           <p className="text-sm sm:text-base text-text-secondary leading-[1.8]">
@@ -194,7 +194,7 @@ export default function FAQ() {
     <section ref={sectionRef} className="px-6 sm:px-10 py-24 max-w-[1400px] mx-auto">
       {/* Two-column: title left, questions right */}
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-20">
-        {/* Left — sticky title */}
+        {/* Left - sticky title */}
         <div className="lg:col-span-4">
           <div ref={titleRef} className="lg:sticky lg:top-28 perspective-[1000px]">
             <div className="faq-title-line opacity-0">
@@ -235,7 +235,7 @@ export default function FAQ() {
           </div>
         </div>
 
-        {/* Right — FAQ list */}
+        {/* Right - FAQ list */}
         <div className="lg:col-span-8">
           <div className="faq-list rounded-2xl border border-border overflow-hidden px-5 sm:px-8">
             {faqs.map((faq, i) => (

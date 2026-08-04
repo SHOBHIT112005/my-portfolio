@@ -129,7 +129,7 @@ export default function Navbar() {
             </div>
           </div>
 
-          {/* Right — desktop */}
+          {/* Right - desktop */}
           <div className="hidden md:flex items-center gap-1">
             {siteConfig.navLinks.map((item) => (
               <Link
@@ -148,7 +148,7 @@ export default function Navbar() {
             </Link>
           </div>
 
-          {/* Hamburger — mobile only */}
+          {/* Hamburger - mobile only */}
           <button
             onClick={() => setMenuOpen(true)}
             aria-label="Open menu"
@@ -160,7 +160,7 @@ export default function Navbar() {
         </div>
       </nav>
 
-      {/* Mobile menu — rendered via portal on document.body */}
+      {/* Mobile menu - rendered via portal on document.body */}
       {menuOpen && (
         <MobileMenu onClose={() => setMenuOpen(false)} />
       )}

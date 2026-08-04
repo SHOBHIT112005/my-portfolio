@@ -68,7 +68,7 @@ const services = [
   },
   {
     title: "Full-Time SDE Roles",
-    desc: "B.Tech complete — available to join immediately",
+    desc: "B.Tech complete - available to join immediately",
     color: "#b15fff",
   },
 ];
@@ -146,17 +146,17 @@ export default function ContactPage() {
           </div>
           <div className="contact-hero-line opacity-0 border-t border-border mt-12 pt-8">
             <p className="text-text-secondary text-lg sm:text-xl max-w-xl ml-auto leading-relaxed text-right">
-              Open to full stack roles and freelance work — or just a
+              Open to full stack roles and freelance work - or just a
               conversation about how any of these projects were built.
             </p>
           </div>
         </div>
       </section>
 
-      {/* ═══ 2. CONTACT METHODS — BENTO GRID ═══ */}
+      {/* ═══ 2. CONTACT METHODS - BENTO GRID ═══ */}
       <section ref={bentoRef} className="px-6 sm:px-10 py-24 max-w-[1400px] mx-auto">
         <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
-          {/* Email card — large, spans 2 rows */}
+          {/* Email card - large, spans 2 rows */}
           <a
             href={`mailto:${siteConfig.email}`}
             className="contact-card opacity-0 group relative overflow-hidden rounded-2xl border border-border p-8 md:p-12 md:row-span-2 transition-all duration-500 hover:border-accent/30 hover:scale-[1.01] cursor-pointer"
@@ -189,7 +189,7 @@ export default function ContactPage() {
                   {siteConfig.email}
                 </span>
                 <p className="text-text-tertiary text-sm mt-4">
-                  Drop a line anytime — I read every email.
+                  Drop a line anytime - I read every email.
                 </p>
               </div>
             </div>
@@ -211,7 +211,7 @@ export default function ContactPage() {
                 Available to start immediately
               </h3>
               <p className="text-text-tertiary text-sm">
-                Based in {siteConfig.location} — {siteConfig.timezone} · Phone{" "}
+                Based in {siteConfig.location} - {siteConfig.timezone} · Phone{" "}
                 <a
                   href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
                   className="hover:text-accent transition-colors"

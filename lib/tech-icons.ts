@@ -12,7 +12,7 @@ function makeTechSvg(bg: string, fg: string, label: string, shape: string): stri
   </svg>`;
 }
 
-// Go — gopher-blue speed lines
+// Go - gopher-blue speed lines
 const goSvg = makeTechSvg(
   "#0f1117",
   "#00ADD8",
@@ -26,7 +26,7 @@ const goSvg = makeTechSvg(
   </g>`
 );
 
-// C++ — plus signs
+// C++ - plus signs
 const cppSvg = makeTechSvg(
   "#0f1117",
   "#659AD2",
@@ -38,7 +38,7 @@ const cppSvg = makeTechSvg(
   </g>`
 );
 
-// TypeScript — TS in a rounded square
+// TypeScript - TS in a rounded square
 const tsSvg = makeTechSvg(
   "#0f1117",
   "#3178C6",
@@ -49,7 +49,7 @@ const tsSvg = makeTechSvg(
   </g>`
 );
 
-// React — atom/orbital shape
+// React - atom/orbital shape
 const reactSvg = makeTechSvg(
   "#0f1117",
   "#61DAFB",
@@ -62,7 +62,7 @@ const reactSvg = makeTechSvg(
   </g>`
 );
 
-// Next.js — N in a circle
+// Next.js - N in a circle
 const nextSvg = makeTechSvg(
   "#0f1117",
   "#ffffff",
@@ -73,7 +73,7 @@ const nextSvg = makeTechSvg(
   </g>`
 );
 
-// .NET — purple rounded square
+// .NET - purple rounded square
 const dotnetSvg = makeTechSvg(
   "#0f1117",
   "#8A56E2",
@@ -85,7 +85,7 @@ const dotnetSvg = makeTechSvg(
   </g>`
 );
 
-// Node.js — hexagon
+// Node.js - hexagon
 const nodeSvg = makeTechSvg(
   "#0f1117",
   "#539E43",
@@ -96,7 +96,7 @@ const nodeSvg = makeTechSvg(
   </g>`
 );
 
-// PostgreSQL — database cylinder
+// PostgreSQL - database cylinder
 const pgSvg = makeTechSvg(
   "#0f1117",
   "#336791",
@@ -110,7 +110,7 @@ const pgSvg = makeTechSvg(
   </g>`
 );
 
-// MongoDB — leaf
+// MongoDB - leaf
 const mongoSvg = makeTechSvg(
   "#0f1117",
   "#47A248",
@@ -121,7 +121,7 @@ const mongoSvg = makeTechSvg(
   </g>`
 );
 
-// Redis — stacked layers
+// Redis - stacked layers
 const redisSvg = makeTechSvg(
   "#0f1117",
   "#DC382D",
@@ -133,7 +133,7 @@ const redisSvg = makeTechSvg(
   </g>`
 );
 
-// Docker — container blocks on a whale line
+// Docker - container blocks on a whale line
 const dockerSvg = makeTechSvg(
   "#0f1117",
   "#2496ED",
@@ -148,7 +148,7 @@ const dockerSvg = makeTechSvg(
   </g>`
 );
 
-// Tailwind — wind waves
+// Tailwind - wind waves
 const tailwindSvg = makeTechSvg(
   "#0f1117",
   "#38BDF8",

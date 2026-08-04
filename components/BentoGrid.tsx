@@ -118,7 +118,7 @@ export default function BentoGrid() {
         }
       );
 
-      // Big lead letter — gentle fade up
+      // Big lead letter - gentle fade up
       gsap.fromTo(
         ".letter-lead",
         { y: 30, opacity: 0 },
@@ -131,7 +131,7 @@ export default function BentoGrid() {
         }
       );
 
-      // First word tail — slides from left
+      // First word tail - slides from left
       gsap.fromTo(
         ".letters-first",
         { x: -60, opacity: 0 },
@@ -145,7 +145,7 @@ export default function BentoGrid() {
         }
       );
 
-      // Second word body — slides from left
+      // Second word body - slides from left
       gsap.fromTo(
         ".letters-second",
         { x: -60, opacity: 0 },
@@ -159,7 +159,7 @@ export default function BentoGrid() {
         }
       );
 
-      // Big trailing letter — gentle fade up
+      // Big trailing letter - gentle fade up
       gsap.fromTo(
         ".letter-tail",
         { y: 30, opacity: 0 },
@@ -238,7 +238,7 @@ export default function BentoGrid() {
 
       {/* Bento Grid */}
       <div className="grid grid-cols-1 md:grid-cols-12 gap-4 auto-rows-auto">
-        {/* Featured 1 — LARGE card spanning 8 cols */}
+        {/* Featured 1 - LARGE card spanning 8 cols */}
         <BentoCard className="md:col-span-8 md:row-span-2" index={0}>
           <div className="h-full">
             <a
@@ -265,7 +265,7 @@ export default function BentoGrid() {
             </a>
             <div className="p-6 md:p-8">
               <span className="text-xs text-text-tertiary uppercase tracking-widest">
-                {featured[0]?.year} — {featured[0]?.subtitle}
+                {featured[0]?.year} - {featured[0]?.subtitle}
               </span>
               <h3 className="font-[family-name:var(--font-display)] text-2xl sm:text-3xl md:text-4xl font-bold text-text mt-3 mb-4 tracking-tight leading-[1.1] flex flex-wrap items-center gap-x-4 gap-y-2">
                 <a
@@ -329,7 +329,7 @@ export default function BentoGrid() {
           </div>
         </BentoCard>
 
-        {/* Profile card — right column */}
+        {/* Profile card - right column */}
         <BentoCard className="md:col-span-4" index={1}>
           <div className="p-6 md:p-8 h-full flex flex-col justify-between" id="about">
             <div>
@@ -441,7 +441,7 @@ export default function BentoGrid() {
               </div>
               <div className="p-6">
                 <span className="text-xs text-text-tertiary uppercase tracking-widest">
-                  {featured[1].year} — {featured[1].subtitle}
+                  {featured[1].year} - {featured[1].subtitle}
                 </span>
                 <h3 className="font-[family-name:var(--font-display)] text-xl font-bold text-text mt-2 mb-2 tracking-tight flex flex-wrap items-center gap-x-3 gap-y-2">
                   <span className="group-hover:text-accent transition-colors duration-300">
@@ -532,7 +532,7 @@ export default function BentoGrid() {
               </div>
               <div className="p-5">
                 <span className="text-[10px] text-text-tertiary uppercase tracking-widest">
-                  {project.year} — {project.subtitle}
+                  {project.year} - {project.subtitle}
                 </span>
                 <h3 className="font-[family-name:var(--font-display)] text-lg font-bold text-text mt-2 mb-1.5 tracking-tight leading-snug flex flex-wrap items-center gap-x-3 gap-y-2">
                   <span className="group-hover:text-accent transition-colors duration-300">

@@ -27,7 +27,7 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: {
     default: siteConfig.title,
-    template: `%s — ${siteConfig.siteName}`,
+    template: `%s - ${siteConfig.siteName}`,
   },
   description: siteConfig.description,
   metadataBase: new URL(siteConfig.siteUrl),

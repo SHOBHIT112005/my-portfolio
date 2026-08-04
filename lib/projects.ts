@@ -5,7 +5,7 @@ export interface Project {
   stack: string[];
   highlights?: string[];
   repo: string;
-  /** Deployed site, if there is one — the project title links here instead of the repo. */
+  /** Deployed site, if there is one - the project title links here instead of the repo. */
   live?: string;
   category: string;
   categoryColor: string;
@@ -22,7 +22,7 @@ export const projects: Project[] = [
     title: "TechNest",
     subtitle: "Full Stack E-Commerce Platform",
     excerpt:
-      "A decoupled storefront with a Next.js 16 frontend and a Go (Gin) REST API — 25+ products across 4 categories with filtering, search, and pagination. Stripe checkout with webhook verification handles 100+ concurrent orders end to end in under 3 seconds.",
+      "A decoupled storefront with a Next.js 16 frontend and a Go (Gin) REST API - 25+ products across 4 categories with filtering, search, and pagination. Stripe checkout with webhook verification handles 100+ concurrent orders end to end in under 3 seconds.",
     stack: ["Next.js 16", "Go (Gin)", "PostgreSQL", "Redis", "Stripe", "Docker"],
     highlights: [
       "Redis cart caching cut database reads by ~60% across 5,000+ daily operations",
@@ -95,7 +95,7 @@ export const projects: Project[] = [
     title: "Productivity Guardian",
     subtitle: "Offline-First Windows Desktop App",
     excerpt:
-      "Not another todo list — it guards your focus. Tracks daily tasks by priority, generates weekly progress reports, and stops you leaving the desk with critical work unfinished.",
+      "Not another todo list - it guards your focus. Tracks daily tasks by priority, generates weekly progress reports, and stops you leaving the desk with critical work unfinished.",
     stack: ["C#", ".NET", "Desktop UI", "Local storage"],
     repo: "https://github.com/SHOBHIT112005/Productivity-Guardian",
     category: "Desktop",
@@ -107,7 +107,7 @@ export const projects: Project[] = [
     title: "Apple iPhone Website",
     subtitle: "3D Product Page Recreation",
     excerpt:
-      "A rebuild of Apple's iPhone 15 Pro page — a real-time 3D model you can rotate and recolour, driven by scroll-timed GSAP sequences and a custom video playback scrubber.",
+      "A rebuild of Apple's iPhone 15 Pro page - a real-time 3D model you can rotate and recolour, driven by scroll-timed GSAP sequences and a custom video playback scrubber.",
     stack: ["React", "Three.js", "GSAP", "Tailwind CSS"],
     repo: "https://github.com/SHOBHIT112005/Apple-iPhone-Website",
     category: "Frontend",
@@ -120,7 +120,7 @@ export const projects: Project[] = [
     title: "Sorting Visualizer",
     subtitle: "Real-Time Algorithm Visualisation",
     excerpt:
-      "An SFML desktop app that animates bubble, insertion, merge, and heap sort step by step — colour-coded for comparisons, sorted regions, and untouched elements, with adjustable array size.",
+      "An SFML desktop app that animates bubble, insertion, merge, and heap sort step by step - colour-coded for comparisons, sorted regions, and untouched elements, with adjustable array size.",
     stack: ["C++", "SFML", "Algorithms"],
     repo: "https://github.com/SHOBHIT112005/Sorting-Visualizer",
     category: "Systems",

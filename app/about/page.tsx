@@ -12,7 +12,7 @@ gsap.registerPlugin(ScrollTrigger);
 const skills = [
   {
     title: "Backend Engineering",
-    desc: "Go (Gin), ASP.NET Core, Node.js — REST APIs, GORM, EF Core, Dapper",
+    desc: "Go (Gin), ASP.NET Core, Node.js - REST APIs, GORM, EF Core, Dapper",
     color: "#c4f541",
     span: "md:col-span-2 md:row-span-2",
     icon: (
@@ -54,7 +54,7 @@ const skills = [
   },
   {
     title: "Databases & Caching",
-    desc: "PostgreSQL, MongoDB, SQL Server, Redis — schema and query design",
+    desc: "PostgreSQL, MongoDB, SQL Server, Redis - schema and query design",
     color: "#ff9f43",
     span: "md:col-span-1 md:row-span-1",
     icon: (
@@ -103,19 +103,19 @@ const timeline = [
     year: "2026",
     role: "Building full stack, end to end",
     company: "TechNest (shipped) · Asset Management · Gambare Companion · Productivity Guardian",
-    desc: "Shipped TechNest in early 2026 — Stripe checkout and the Redis cart were the last pieces. Then an enterprise Blazor app with a Gemini admin agent, a Live2D VS Code companion with Voicevox audio, and an offline-first Windows productivity app in C#.",
+    desc: "Shipped TechNest in early 2026 - Stripe checkout and the Redis cart were the last pieces. Then an enterprise Blazor app with a Gemini admin agent, a Live2D VS Code companion with Voicevox audio, and an offline-first Windows productivity app in C#.",
   },
   {
     year: "2025",
     role: "Wiring AI into a real product",
     company: "Cognito · TechNest (started)",
-    desc: "An AI learning platform on the MERN stack — the build where an LLM stopped being a side experiment and became a feature users depended on. TechNest started here too, in pieces: the Go API and catalog first, payments and caching later.",
+    desc: "An AI learning platform on the MERN stack - the build where an LLM stopped being a side experiment and became a feature users depended on. TechNest started here too, in pieces: the Go API and catalog first, payments and caching later.",
   },
   {
     year: "2024",
     role: "Frontend Web Developer",
     company: "OnePV",
-    desc: "Shipped the company's marketing site in 6 weeks with 2 PMs and 3 designers — 35+ responsive components, a 15-component reusable library, and analytics that lifted sign-ups 15%.",
+    desc: "Shipped the company's marketing site in 6 weeks with 2 PMs and 3 designers - 35+ responsive components, a 15-component reusable library, and analytics that lifted sign-ups 15%.",
   },
   {
     year: "2023",
@@ -127,7 +127,7 @@ const timeline = [
     year: "2022",
     role: "B.Tech, Chemical Engineering",
     company: "IIT (BHU) Varanasi",
-    desc: "Chemical engineering by degree, software by choice. The coursework taught me to model systems and check assumptions before trusting a result; the rest — C++, OOP, DBMS, operating systems — I picked up outside the syllabus and kept going. Finished with a CGPA of 8.61.",
+    desc: "Chemical engineering by degree, software by choice. The coursework taught me to model systems and check assumptions before trusting a result; the rest - C++, OOP, DBMS, operating systems - I picked up outside the syllabus and kept going. Finished with a CGPA of 8.61.",
   },
 ];
 
@@ -135,7 +135,7 @@ const facts = [
   { symbol: "⌘", label: "Go-to language", detail: "C++ for contests, Go for services" },
   { symbol: "◷", label: "Contest ritual", detail: "LeetCode weeklies, most Sundays" },
   { symbol: "⚙", label: "Current obsession", detail: "Agent evals & Clean Architecture" },
-  { symbol: "⌂", label: "Based in", detail: "India — IST" },
+  { symbol: "⌂", label: "Based in", detail: "India - IST" },
 ];
 
 export default function AboutPage() {
@@ -154,7 +154,7 @@ export default function AboutPage() {
         { y: 0, opacity: 1, duration: 1.2, stagger: 0.12, ease: "power4.out", delay: 0.3 }
       );
 
-      // Hero scroll exit — split apart (scrub reverses on scroll back)
+      // Hero scroll exit - split apart (scrub reverses on scroll back)
       gsap.fromTo(".about-title-left",
         { x: 0, opacity: 1 },
         { x: -200, opacity: 0, ease: "none", scrollTrigger: { trigger: heroRef.current, start: "30% top", end: "90% top", scrub: 1.5 } }
@@ -164,14 +164,14 @@ export default function AboutPage() {
         { x: 200, opacity: 0, ease: "none", scrollTrigger: { trigger: heroRef.current, start: "30% top", end: "90% top", scrub: 1.5 } }
       );
 
-      // Bio — photo slides in
+      // Bio - photo slides in
       gsap.fromTo(
         ".about-photo",
         { x: -60, opacity: 0 },
         { x: 0, opacity: 1, duration: 1.2, ease: "power3.out", scrollTrigger: { trigger: bioRef.current, start: "top 75%" } }
       );
 
-      // Bio — text stagger
+      // Bio - text stagger
       gsap.fromTo(
         ".about-bio-block",
         { y: 40, opacity: 0 },
@@ -185,7 +185,7 @@ export default function AboutPage() {
         { y: 0, opacity: 1, duration: 1, ease: "power3.out", scrollTrigger: { trigger: skillsRef.current, start: "top 80%" } }
       );
 
-      // Skill cards — bento stagger
+      // Skill cards - bento stagger
       gsap.fromTo(
         ".skill-card",
         { y: 50, opacity: 0, scale: 0.95 },
@@ -294,8 +294,8 @@ export default function AboutPage() {
                   I
                 </span>
                 write software that has to survive contact with real users. That
-                started with competitive programming — C++, tight constraints, a
-                clock running — and turned into building the whole thing: the API,
+                started with competitive programming - C++, tight constraints, a
+                clock running - and turned into building the whole thing: the API,
                 the database schema, the cache in front of it, and the interface on
                 top.
               </p>
@@ -324,7 +324,7 @@ export default function AboutPage() {
                 I care about the boring parts other people skip: tests that catch
                 real regressions, caches that actually cut database reads, layered
                 architecture that survives the second feature request. Degree
-                done — now I&apos;m looking for a team that ships.
+                done - now I&apos;m looking for a team that ships.
               </p>
             </div>
 
@@ -349,7 +349,7 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* ═══ 3. SKILLS / EXPERTISE — BENTO GRID ═══ */}
+      {/* ═══ 3. SKILLS / EXPERTISE - BENTO GRID ═══ */}
       <section ref={skillsRef} className="px-6 sm:px-10 py-24 max-w-[1400px] mx-auto">
         {/* Heading */}
         <div className="skills-heading opacity-0 mb-14">
@@ -388,7 +388,7 @@ export default function AboutPage() {
                 }}
               />
 
-              {/* Icon — positioned in background */}
+              {/* Icon - positioned in background */}
               <div
                 className="absolute right-4 bottom-4 w-24 h-24 md:w-32 md:h-32 transition-all duration-700 group-hover:scale-110 group-hover:translate-x-1 group-hover:-translate-y-1"
                 style={{ color: skill.color }}

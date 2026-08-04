@@ -10,21 +10,21 @@ gsap.registerPlugin(ScrollTrigger);
 
 const milestones = [
   {
-    title: "Frontend Web Developer — OnePV",
+    title: "Frontend Web Developer - OnePV",
     detail:
       "Shipped the marketing site in 6 weeks: 35+ responsive components, Lighthouse accessibility 62 → 85, performance 71 → 88.",
     meta: "2024",
     color: "var(--accent)",
   },
   {
-    title: "B.Tech — IIT (BHU) Varanasi",
+    title: "B.Tech - IIT (BHU) Varanasi",
     detail: "CGPA 8.61. Data structures, operating systems, DBMS, OOP.",
-    meta: "2022 — 26",
+    meta: "2022 - 26",
     color: "var(--cool)",
   },
   {
     title: "LeetCode Knight",
-    detail: "Max rating 1980 — top 3.5% of all users.",
+    detail: "Max rating 1980 - top 3.5% of all users.",
     meta: "1980",
     color: "var(--purple)",
   },
@@ -134,7 +134,7 @@ export default function ToolsShowcase() {
         </div>
       </div>
 
-      {/* InfiniteMenu sphere — full width */}
+      {/* InfiniteMenu sphere - full width */}
       <div
         ref={menuWrapRef}
         className="infinite-menu-wrap rounded-2xl border border-border bg-bg-card overflow-hidden opacity-0"
@@ -164,7 +164,7 @@ export default function ToolsShowcase() {
         </div>
       </div>
 
-      {/* Experience, education and achievements — large typographic list */}
+      {/* Experience, education and achievements - large typographic list */}
       <div className="mt-20">
         <span className="text-xs text-text-tertiary uppercase tracking-widest font-mono block mb-8">
           // Track record

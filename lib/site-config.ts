@@ -1,5 +1,5 @@
 /**
- * Site-wide configuration — edit this file to update your personal details.
+ * Site-wide configuration - edit this file to update your personal details.
  * Every page reads from here, so changing a value here changes it everywhere.
  */
 
@@ -16,7 +16,7 @@ export const siteConfig = {
   // Site metadata
   siteName: "Shobhit Gupta",
   siteUrl: "https://shobhitgupta.vercel.app",
-  title: "Shobhit Gupta — Full Stack Developer",
+  title: "Shobhit Gupta - Full Stack Developer",
   description:
     "Full stack developer building production web apps with Next.js, Go, and .NET. B.Tech from IIT (BHU) Varanasi. LeetCode Knight, Codeforces Specialist.",
   ogImage: "/og-image.png",
@@ -32,7 +32,7 @@ export const siteConfig = {
   // Headline numbers used across the site
   stats: {
     leetcodeRating: "1980",
-    leetcodeRank: "Knight — top 3.5%",
+    leetcodeRank: "Knight - top 3.5%",
     codeforcesRating: "1422",
     codeforcesRank: "Specialist",
     cgpa: "8.61",

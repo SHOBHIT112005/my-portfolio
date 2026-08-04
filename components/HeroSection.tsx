@@ -88,7 +88,7 @@ export default function HeroSection() {
         <div className="absolute top-0 left-3/4 w-px h-full bg-text" />
       </div>
 
-      {/* Right-side geometric graphic — blends into background */}
+      {/* Right-side geometric graphic - blends into background */}
       <div className="hero-graphic absolute right-[-8%] top-1/2 -translate-y-1/2 w-[600px] h-[600px] md:w-[750px] md:h-[750px] pointer-events-none opacity-0">
         {/* Soft glow behind */}
         <div className="absolute inset-[15%] rounded-full bg-accent/[0.04] blur-[80px]" />
@@ -154,7 +154,7 @@ export default function HeroSection() {
       </div>
 
       <div className="relative z-10 max-w-[1400px] mx-auto w-full">
-        {/* Identity bar — name, role, contact */}
+        {/* Identity bar - name, role, contact */}
         <div
           ref={badgeRef}
           className="flex flex-wrap items-center gap-x-4 gap-y-3 mb-10 opacity-0"
@@ -194,7 +194,7 @@ export default function HeroSection() {
         {/* MASSIVE NAME */}
         <div className="origin-left">
           <h1 className="sr-only">
-            {siteConfig.name} — {siteConfig.role}
+            {siteConfig.name} - {siteConfig.role}
           </h1>
           <div
             ref={(el) => { lineRefs.current[0] = el; }}
@@ -228,7 +228,7 @@ export default function HeroSection() {
             ref={subtitleRef}
             className="text-text-secondary text-lg sm:text-xl max-w-md leading-relaxed opacity-0"
           >
-            B.Tech from IIT (BHU) Varanasi. I build things that ship — Go and
+            B.Tech from IIT (BHU) Varanasi. I build things that ship - Go and
             .NET backends, Next.js frontends, and the
             <span className="text-accent"> AI layers</span> in between.
           </p>
