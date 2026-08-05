@@ -3,7 +3,7 @@
   "version": "0.1.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev -p 3210",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
@@ -11,6 +11,7 @@
   },
   "dependencies": {
     "@gsap/react": "^2.1.2",
+    "@vercel/analytics": "^2.0.1",
     "agentation": "^3.0.1",
     "framer-motion": "^12.38.0",
     "gl-matrix": "^3.4.4",

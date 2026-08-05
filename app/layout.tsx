@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Space_Grotesk, DM_Sans } from "next/font/google";
 import "./globals.css";
+import { Analytics } from "@vercel/analytics/next";
 import { AgentationProvider } from "@/components/AgentationProvider";
 import Navbar from "@/components/Navbar";
 import SmoothScroll from "@/components/SmoothScroll";
@@ -67,6 +68,7 @@ export default function RootLayout({
           {children}
         </SmoothScroll>
         <AgentationProvider />
+        <Analytics />
       </body>
     </html>
   );
