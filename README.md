@@ -1,4 +1,4 @@
-# Shobhit Gupta's Portfolio
+# My Portfolio
 
 A dark, editorial portfolio website built with Next.js and Tailwind CSS. It presents a developer profile, featured work, technical strengths, and contact details in a polished, high-contrast design.
 
