@@ -338,6 +338,7 @@ export default function BentoGrid() {
                   src="/images/portrait.jpg"
                   alt={siteConfig.name}
                   fill
+                  sizes="56px"
                   className="object-cover"
                 />
               </div>
@@ -429,7 +430,8 @@ export default function BentoGrid() {
                   alt={featured[1].title}
                   fill
                   sizes="(max-width: 768px) 100vw, 42vw"
-                  loading="lazy"
+                  loading="eager"
+                  fetchPriority="low"
                   className={`${
                     featured[1].imageFit === "contain" ? "object-contain" : "object-cover"
                   } transition-transform duration-700 group-hover:scale-105`}
@@ -507,7 +509,8 @@ export default function BentoGrid() {
                       alt={project.title}
                       fill
                       sizes="(max-width: 768px) 100vw, 33vw"
-                      loading="lazy"
+                      loading="eager"
+                      fetchPriority="low"
                       className={`transition-transform duration-700 group-hover:scale-105 ${
                         project.imageFit === "contain"
                           ? "object-contain bg-[#0b0a0e]"
