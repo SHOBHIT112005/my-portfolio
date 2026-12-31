@@ -36,7 +36,7 @@ export const siteConfig = {
     codeforcesRating: "1422",
     codeforcesRank: "Specialist",
     cgpa: "8.61",
-    projects: "7",
+    projects: "8",
   },
 
   // Navigation
