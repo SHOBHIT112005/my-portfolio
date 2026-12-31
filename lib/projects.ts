@@ -61,6 +61,20 @@ export const projects: Project[] = [
     year: "2026",
   },
   {
+    title: "Vetan",
+    subtitle: "Multi-Tenant Payroll Platform",
+    excerpt:
+      "Payroll for small teams in India that explains every line of a payslip. A pure, versioned rules engine works out income tax, PF and ESI, a second person approves, and row-level security keeps every customer apart. Backed by 2,100+ automated tests.",
+    stack: ["TypeScript", "React 19", "Fastify", "PostgreSQL", "Docker", "Three.js", "Astro"],
+    repo: "https://github.com/SHOBHIT112005/Vetan",
+    live: "https://vetan-launch-website.vercel.app",
+    category: "Full Stack",
+    categoryColor: "var(--accent)",
+    image: "/images/vetan.jpg",
+    number: "03",
+    year: "2026",
+  },
+  {
     title: "Asset Management App",
     subtitle: "Enterprise Platform with an AI Admin Agent",
     excerpt:
@@ -74,7 +88,7 @@ export const projects: Project[] = [
     repo: "https://github.com/SHOBHIT112005/AssetManagementApp",
     category: "Enterprise",
     categoryColor: "var(--purple)",
-    number: "03",
+    number: "04",
     year: "2026",
   },
   {
@@ -88,7 +102,7 @@ export const projects: Project[] = [
     categoryColor: "var(--hot)",
     image: "/images/gambare.png",
     imageFit: "contain",
-    number: "04",
+    number: "05",
     year: "2026",
   },
   {
@@ -100,7 +114,7 @@ export const projects: Project[] = [
     repo: "https://github.com/SHOBHIT112005/Productivity-Guardian",
     category: "Desktop",
     categoryColor: "var(--warm)",
-    number: "05",
+    number: "06",
     year: "2025",
   },
   {
@@ -113,7 +127,7 @@ export const projects: Project[] = [
     category: "Frontend",
     categoryColor: "var(--cool)",
     image: "/images/apple-iphone.png",
-    number: "06",
+    number: "07",
     year: "2025",
   },
   {
@@ -126,7 +140,7 @@ export const projects: Project[] = [
     category: "Systems",
     categoryColor: "var(--purple)",
     image: "/images/sorting-visualizer.png",
-    number: "07",
+    number: "08",
     year: "2024",
   },
 ];

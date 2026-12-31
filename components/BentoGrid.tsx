@@ -488,7 +488,7 @@ export default function BentoGrid() {
         {/* Remaining projects */}
         {rest.map((project, i) => (
           <BentoCard key={project.title} className="md:col-span-4" index={5 + i}>
-            <a href={project.repo} target="_blank" rel="noopener noreferrer" className="block h-full">
+            <a href={project.live || project.repo} target="_blank" rel="noopener noreferrer" className="block h-full">
               {/* Screenshot if there is one, otherwise a tinted header block */}
               <div
                 className="relative w-full aspect-[3/2] overflow-hidden flex items-end p-5"
@@ -539,6 +539,7 @@ export default function BentoGrid() {
                     {project.title}
                   </span>
                   <CategoryPill label={project.category} color={project.categoryColor} />
+                  {project.live && <CategoryPill label="Live" color="var(--accent)" />}
                 </h3>
                 <p className="text-sm text-text-secondary leading-relaxed">
                   {project.excerpt}
